@@ -1,6 +1,6 @@
 **Install and Setup**
 1. Install Apache
-> dnf install httpd
+'dnf install httpd'
 
 2. Enable httpd daemon to boot on startup
 > systemctl enable httpd
