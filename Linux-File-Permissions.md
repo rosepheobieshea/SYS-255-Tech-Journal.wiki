@@ -1,4 +1,4 @@
-**stuff** \
+**commands** \
 add user `useradd <user>` \
 change user password `passwd <user>` \
 add group `groupadd <groupname>` \
